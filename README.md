@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+👋 About Me<br><br>I'm Angelica Gera, a recent Bachelor of Science in Computer Science graduate with a passion for creating intuitive and visually appealing digital experiences. I specialize in UI/UX design, transforming ideas into user-friendly interfaces using Figma while also bringing them to life through modern web and mobile technologies.<br><br>I enjoy designing responsive applications, solving real-world problems through technology, and continuously improving my skills in frontend development. I'm detail-oriented, adaptable, and always eager to learn new tools and frameworks that help me build better software.<br><br>Outside of coding, I enjoy exploring new design trends, improving user experiences, and collaborating on projects that make a positive impact.<br>🛠️ Skills & Technologies<br><br>Frontend<br>- HTML5<br>- CSS3<br>- JavaScript<br>- React<br>- React Native<br><br>UI/UX Design<br>- Figma<br>- Canva<br>- Responsive Web Design<br>- Prototyping<br><br>Database<br>- SQL<br>- MySQL<br><br>Tools<br>- Git & GitHub<br>- Microsoft Office<br>- Google Workspace<br>- ChatGPT<br>- GitHub Copilot<br><br>🚀 Featured Projects<br>📱 CountCrafts<br>An educational mobile application that teaches basic mathematics through interactive gameplay, animations, and engaging challenges.<br><br>🛒 EbaybayMo<br>A web and mobile marketplace application designed to provide a seamless shopping experience.<br><br>🎨 BahinPay UI/UX Design<br>Designed user interfaces and interactive prototypes in Figma, focusing on usability, accessibility, and modern design principles.<br><br>🌱 I'm Currently Learning<br>- Advanced React & React Native<br>- TypeScript<br>- UI/UX Best Practices<br>- API Integration<br>- Modern Frontend Development<br>- Software Engineering Principles<br><br>💬 Ask Me About<br>- UI/UX Design<br>- Figma<br>- React & React Native<br>- Frontend Development<br>- Responsive Web Design<br>- JavaScript<br>- Academic Projects<br><br>⚡ Fun Fact<br>I love turning ideas into clean, user-friendly interfaces. I enjoy spending as much time perfecting the user experience as I do writing the code behind it.
 
-<!--
-**AngelicaGera/AngelicaGera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Angelica Gera) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/wabuuu) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Angelica Gera) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@dabudi) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Gera Angelica L.) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:angelicalgera@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=AngelicaGera&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=AngelicaGera&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=AngelicaGera&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=AngelicaGera&icon=10&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
